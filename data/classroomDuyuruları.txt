@@ -1,0 +1,29 @@
+Soru:  Çeşitli lojistik engellerden (uzak lokasyon, vb. ) ötürü son tarihe kadar Staj Kabul Yazımın ıslak imzalı (orjinal) haline ulaşamayacağım, ne yapmalıyım?
+
+Cevap:  Süreci aksatmamak veya son teslim tarihine (bahar dönemi final sınavlarından 10 iş günü öncesine) yetiştirmek adına ilk aşamada dijital PDF versiyonunun çıktısını (e-imzalı veya dijital olarak imzalanmış olabilir ) komisyona sunarak işlemlerinizi yürütebilirsiniz; fakat belgelerin ıslak imzalı fiziksel asıllarını elde ettiğinizde (en geç gelecek dönem başında- Eylül 2026), dosyanızı tamamlamak üzere poşet dosya içerisinde komisyona fiziksel olarak da teslim etmeniz gerekecektir.
+Yasir Kilic
+Oluşturulma tarihi: 25 Nis
+
+---------------------------------------------------
+
+Ön onay almak için gönderdiğiniz mailleri komisyondaki üç kişiyi (ukilic, ykilic, maktas) de alıcı kısmına ekleyerek gönderiniz. Ön onay almak için gönderdiğiniz mailleri komisyondaki üç kişiyi (ukilic, ykilic, maktas) de alıcı kısmına ekleyerek gönderiniz. Ön onay almak için gönderdiğiniz mailleri komisyondaki üç kişiyi (ukilic, ykilic, maktas) de alıcı kısmına ekleyerek gönderiniz. 
+
+Toplantıda ve sonrasında paylaştığımız belgede belirtilmesine rağmen buna dikkat edilmiyor. Belge takibi ve hızlı cevap için önemli.
+Umit Kilic
+Oluşturulma tarihi: 2 Nis
+----------------------------------------------------
+Merhaba arkadaşlar,
+Staj başvuru süreciyle ilgili aşağıdaki hususlara dikkat etmenizi rica ederiz:
+i. Başvuru belgelerinizde yer alan nihai imza (Staj Komisyonu Başkanı imzası) kısmını boş bırakarak teslim edebilirsiniz. Bu imzalar uygun bir zamanda toplu olarak tamamlanacaktır.
+
+ii. Belgelerinizi teslim etmeden önce tarafımızdan “ön onay” almanız gerekmektedir. Bu uygulamanın amacı, olası bürokratik sorunların 
+önüne, sürecin başında,  geçmektir. Ön onay için belgelerinizin dijital halini (PDF veya fotoğraf formatında) ukilic@atu.edu.tr,ykilic@atu.edu.tr ve maktas@atu.edu.tr adreslerine gönderebilirsiniz.
+
+iii.Staj evraklarınızı resmi kanallar aracılığıyla iletmeniz gerekmektedir. Bu kapsamda belgelerinizi imza karşılığında 118 nolu odanın kapısındaki kutudan teslim etmeniz en doğru ve resmi yöntemdir.Ayrıca belgelerinizin dijital kopyasını (PDF formatında) “STAJ BAŞVURU FORMLARI” ödevi üzerinden sisteme yüklemeniz zorunludur.
+
+İş birliğiniz için teşekkür eder, iyi çalışmalar dileriz.
+BBF Bilgisayar Mühendisliği
+Staj Komisyonu
+------------------------------------------
+Stajda yapılacak işler kesinlikle mühendislik işi olmalıdır. Sadece format atmak veya kablo bağlamak gibi teknisyen seviyesindeki işler staj olarak kabul edilmez ve stajınız geçersiz sayılır.
+Ayrıca, staj yaptığınız şirkette sizden sorumlu olan en az bir mühendis (Bilgisayar, Yazılım veya Elektrik-Elektronik Mühendisi) bulunması zorunludur. Aksi durumda stajınız kabul edilmeyecektir.
